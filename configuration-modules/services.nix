@@ -26,12 +26,12 @@
         battery = {
           governor = "powersave";
           energy_performance_preference = "balance_power";
-          turbo = "never";
+          turbo = "auto";
         };
         charger = {
           governor = "powersave";
-          energy_performance_preference = "balance_performance";
-          turbo = "auto";
+          energy_performance_preference = "performance";
+          turbo = "always";
         };
       };
     };
