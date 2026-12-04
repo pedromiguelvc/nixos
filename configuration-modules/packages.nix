@@ -16,9 +16,18 @@
   ];
 
   programs = {
+    hyprlock.enable = true;
+    nix-ld.enable = true;
+    zsh.enable = true;
+
     hyprland = {
       enable = true;
       withUWSM = true;
+    };
+
+    git = {
+      enable = true;
+      config.safe.directory = "/home/carburauto/nixos";
     };
 
     nh = {
@@ -29,12 +38,5 @@
       };
       flake = "/home/carburauto/nixos";
     };
-
-    hyprlock.enable = true;
-
-    nix-ld.enable = true;
-
-    zsh.enable = true;
-
   };
 }

@@ -28,5 +28,4 @@ let
 in
 {
   preview = mk "preview-flake-update" ./preview.sh;
-  pr = mk "update-flake-lock" ./update-flake-lock.sh;
 }

@@ -1,6 +1,21 @@
 { config, pkgs, ... }:
 
 {
+
+  # Temporary
+  systemd.user.services.notification-log = {
+    Unit = {
+      Description = "Log desktop notifications to the journal";
+      PartOf = [ "graphical-session.target" ];
+      After = [ "graphical-session.target" ];
+    };
+    Service = {
+      ExecStart = "${pkgs.dbus}/bin/dbus-monitor --session \"interface='org.freedesktop.Notifications',member='Notify'\"";
+      Restart = "on-failure";
+    };
+    Install.WantedBy = [ "graphical-session.target" ];
+  };
+
   services = {
     swaync = {
       enable = true;
