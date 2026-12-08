@@ -10,6 +10,7 @@
     fd
     jq
     gh
+    glow
     ripgrep
     trash-cli
     wl-clipboard
