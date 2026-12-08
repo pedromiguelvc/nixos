@@ -13,7 +13,8 @@ M.terminal = "kitty"
 M.fileManager = "thunar"
 M.browser = "flatpak run com.brave.Browser"
 M.powerManager = "wlogout"
-M.menu = "vicinae toggle"
+M.menu = "vicinae open"
+M.clipboardMenu = "vicinae cmd launch clipboard:history"
 
 ---------------
 -- Monitors
@@ -56,6 +57,7 @@ M.apps = {
 	{ key = "B", cmd = M.browser },
 	{ key = "Return", cmd = M.menu },
 	{ key = "M", cmd = M.powerManager },
+	{ key = "V", cmd = M.clipboardMenu },
 }
 
 -- Move focus with mainMod + H/J/K/L
