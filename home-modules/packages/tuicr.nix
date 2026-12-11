@@ -20,17 +20,17 @@
         {
           id = "note";
           label = "question";
-          definition = "ask for clarification";
+          definition = "ask for clarification; no code change yet";
           color = "yellow";
         }
         {
           id = "suggestion";
-          definition = "possible improvement";
+          definition = "possible improvement; confirm before apply";
           color = "blue";
         }
         {
           id = "change";
-          definition = "change the code to what the comment address";
+          definition = "change the code to what the comment addresses";
           color = "red";
         }
         {
