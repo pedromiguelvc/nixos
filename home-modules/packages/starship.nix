@@ -50,14 +50,9 @@
       git_state.format = "[\\($state( $progress_current/$progress_total)\\)]($style) ";
 
       nix_shell = {
-        format = "via [$symbol$state]($style) ";
-        style = "bold blue";
-      };
-      direnv = {
-        disabled = false;
+        symbol = "❄️";
         format = "[$symbol]($style) ";
-        loaded_msg = "";
-        allowed_msg = "";
+        style = "bold blue";
       };
 
       cmd_duration = {
@@ -65,6 +60,7 @@
         format = "took [$duration]($style)";
         style = "yellow";
       };
+
       jobs.format = "[$symbol$number]($style) ";
 
       character = {
@@ -85,7 +81,6 @@
         "$git_state"
         "$git_status"
         "$nix_shell"
-        "$direnv"
         "$python"
         "$nodejs"
         "$rust"
