@@ -82,17 +82,8 @@
 
     };
 
-    plugins = [
-      {
-        name = "powerlevel10k";
-        src = pkgs.zsh-powerlevel10k;
-        file = "share/zsh-powerlevel10k/powerlevel10k.zsh-theme";
-      }
-    ];
-
     initContent = ''
       source ~/.config/zsh/functions.zsh
-      source ~/.config/zsh/p10k.zsh
     '';
   };
 }

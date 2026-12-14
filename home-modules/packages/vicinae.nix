@@ -23,15 +23,30 @@
           icon_theme = "default";
         };
         dark = {
-          name = "vicinae-dark";
+          name = "tokyo-night-custom";
           icon_theme = "default";
         };
       };
       launcher_window = {
-        opacity = 0.98;
+        opacity = 0.90;
       };
 
       keybinding = "vim";
+    };
+
+    themes.tokyo-night-custom = {
+      meta = {
+        version = 1;
+        name = "Tokyo Night Custom";
+        description = "Tokyo Night palette to match tmux and the terminal";
+        variant = "dark";
+        inherits = "vicinae-dark";
+      };
+      colors.core = {
+        background = "#1a1b26";
+        foreground = "#c0caf5";
+        accent = "#7aa2f7";
+      };
     };
   };
 }

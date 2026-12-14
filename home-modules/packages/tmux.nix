@@ -16,7 +16,15 @@ let
       cmd = "tuicr";
       w = 95;
       h = 95;
-      direnv = true;
+      direnv = false;
+    }
+    {
+      key = "m";
+      title = "Glow";
+      cmd = "glow";
+      w = 90;
+      h = 90;
+      direnv = false;
     }
     {
       key = "e";
@@ -24,7 +32,7 @@ let
       cmd = "yazi";
       w = 80;
       h = 80;
-      direnv = true;
+      direnv = false;
     }
     {
       key = "b";

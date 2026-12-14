@@ -57,7 +57,6 @@
           };
         in
         {
-          update-flake-lock = mkApp "Update flake.lock and open the dependency PR" scripts.pr;
           preview-flake-update = mkApp "Preview package changes of a flake update" scripts.preview;
         };
 

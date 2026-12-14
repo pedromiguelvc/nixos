@@ -2,6 +2,7 @@
 
 {
   home.packages = with pkgs; [
+    nvd
     bat
     btop
     curl
@@ -9,6 +10,7 @@
     fd
     jq
     gh
+    glow
     ripgrep
     trash-cli
     wl-clipboard
