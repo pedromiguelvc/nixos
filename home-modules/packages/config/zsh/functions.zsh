@@ -16,17 +16,17 @@ notify_done() {
 _nh-os() {
   local subcmd="$1"; shift
   git -C ~/nixos add -A
-  nh os "$subcmd" ~/nixos "$@"
+  nh os "$subcmd" --ask ~/nixos "$@"
 }
 
 ns()  { _nh-os switch "$@" }
 nst() { _nh-os test "$@" }
 nsb() { _nh-os build "$@" }
 
-nsr() { nh os rollback "$@" }
+nsr() { nh os rollback --ask "$@" }
 nsi() { nh os info }
 
 # Running system vs newest generation (e.g. what autoUpgrade built for next boot)
-nsd() { nvd diff /run/current-system /nix/var/nix/profiles/system }
+nsd()  { dix diff /run/current-system /nix/var/nix/profiles/system }
 # Booted system vs running system (what changed since the last reboot)
-nsdb() { nvd diff /run/booted-system /run/current-system }
+nsdb() { dix diff /run/booted-system /run/current-system }

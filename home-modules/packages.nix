@@ -2,7 +2,7 @@
 
 {
   home.packages = with pkgs; [
-    nvd
+    dix
     bat
     btop
     curl
