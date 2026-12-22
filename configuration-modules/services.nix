@@ -4,6 +4,7 @@
     blueman.enable = true;
     upower.enable = true;
     fwupd.enable = true;
+    fstrim.enable = true;
     udisks2.enable = true;
 
     displayManager = {
