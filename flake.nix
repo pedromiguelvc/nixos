@@ -10,6 +10,11 @@
     };
 
     nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=latest";
+
+    nix-index-database = {
+      url = "github:nix-community/nix-index-database";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =
@@ -18,6 +23,7 @@
       nixpkgs,
       home-manager,
       nix-flatpak,
+      nix-index-database,
       ...
     }:
     let
@@ -31,18 +37,19 @@
         modules = [
           ./configuration.nix
 
-          nix-flatpak.nixosModules.nix-flatpak
-
           home-manager.nixosModules.home-manager
+          nix-flatpak.nixosModules.nix-flatpak
+          nix-index-database.nixosModules.default
 
           {
+            programs.nix-index-database.comma.enable = true;
+
             home-manager = {
+              users.carburauto = import ./home.nix;
               useGlobalPkgs = true;
               useUserPackages = true;
               backupFileExtension = "backup";
             };
-
-            home-manager.users.carburauto = import ./home.nix;
           }
         ];
       };
@@ -71,6 +78,5 @@
             value = p.version or "unknown";
           }) allPackages
         );
-
     };
 }
